@@ -1,6 +1,6 @@
 module unblog
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/dgrijalva/jwt-go v3.2.0+incompatible
@@ -8,7 +8,7 @@ require (
 	github.com/jinzhu/gorm v1.9.1
 	github.com/microcosm-cc/bluemonday v1.0.20
 	github.com/rs/cors v1.7.0
-	golang.org/x/crypto v0.45.0
+	golang.org/x/crypto v0.51.0
 )
 
 require (
@@ -22,6 +22,6 @@ require (
 	github.com/jinzhu/now v1.0.1 // indirect
 	github.com/lib/pq v1.0.0 // indirect
 	github.com/mattn/go-sqlite3 v1.11.0 // indirect
-	golang.org/x/net v0.47.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
 	google.golang.org/appengine v1.6.4 // indirect
 )
